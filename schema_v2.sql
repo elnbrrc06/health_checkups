@@ -1,0 +1,12 @@
+ALTER TABLE Patient
+ADD COLUMN patient_gender VARCHAR(10) NULL;
+
+ALTER TABLE Doctor
+ADD COLUMN doctor_experience INT NULL;
+
+ALTER TABLE Appointment
+ADD COLUMN appointment_reason VARCHAR(255) NULL;
+
+ALTER TABLE Notification
+ADD COLUMN notification_date DATETIME DEFAULT CURRENT_TIMESTAMP;
+
